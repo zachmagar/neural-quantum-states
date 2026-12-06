@@ -2,36 +2,54 @@
 
 Document specifies the one-dimensional TFIM benchmark
 
-Benchmark parameters:
+## 1. Model Definition
 
-- **Coupling strength:** \(J = 1\)
-- **Transverse field strength:** \(h = 1\)
-- **Boundary conditions:** Periodic
+Benchmark is the 1D transverse-field Ising model consisting of a chain of \(N\) spin-1/2 sites.
 
-## 1. Spin Configurations
+The Hamiltonian is:
 
-*To be completed.*
+\[
+H=-J\sum_{i=1}^{N}Z_iZ_{i+1}-h\sum_{i=1}^{N}X_i
+\]
 
-## 2. Nearest-Neighbor Ising Interaction (\(Z_i Z_{i+1}\))
+With variables:
 
-*To be completed.*
+- \(N\): Number of spin sites
+- \(J\): Nearest-neighbor interaction strength
+- \(h\): Transverse-field strength
+- \(Z_i\): Pauli-Z operator acting on site \(i\)
+- \(X_i\): Pauli-X operator acting on site \(i\)
 
-## 3. Transverse-Field Operator (\(X_i\))
+Periodic boundary conditions are used (final spin site interacts with first one):
 
-*To be completed.*
+\[
+Z_{N+1}=Z_1
+\]
 
-## 4. Model Parameters (\(J\) and \(h\))
-
-*To be completed.*
-
-## 5. Periodic Boundary Conditions
-
-*To be completed.*
-
-## 6. Ground-State Energy
+## 2. Spin Configurations
 
 *To be completed.*
 
-## 7. Two-Spin Hamiltonian Matrix
+## 3. Nearest-Neighbor Ising Interaction
+
+*To be completed.*
+
+## 4. Transverse-Field Operator
+
+*To be completed.*
+
+## 5. Model Parameters
+
+*To be completed.*
+
+## 6. Periodic Boundary Conditions
+
+*To be completed.*
+
+## 7. Ground-State Energy
+
+*To be completed.*
+
+## 8. Two-Spin Hamiltonian Matrix
 
 *To be completed.*
